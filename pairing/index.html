@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src http:; base-uri 'none'; form-action 'none'">
+<title>ShipWindow setup</title><link rel="stylesheet" href="pairing.css"></head>
+<body><main><p class="brand">SHIPWINDOW</p><h1>Connect to your window</h1>
+<p id="status" role="status">Checking your secure setup session…</p>
+<p>Keep this phone and your ShipWindow device on the same local network. Guest Wi-Fi or network isolation may prevent a connection.</p>
+<section id="keySection" hidden><h2>Your Open Waters key</h2><p>Get your own key from <a href="https://openwaters.io/ais/token/" target="_blank" rel="noopener noreferrer">Open Waters</a>, then return and paste it here.</p>
+<label for="key">AIS key</label><input id="key" type="password" autocomplete="off" autocapitalize="none" spellcheck="false"><label class="check"><input id="show" type="checkbox"> Show key</label></section>
+<section id="photoSection" hidden><h2>Choose a photograph</h2><p id="target"></p><label for="photo">JPEG, PNG or another supported image, up to 10 MB</label><input id="photo" type="file" accept="image/*"></section>
+<div class="actions"><button id="send" disabled>Send to ShipWindow</button><button id="cancel" class="secondary">Cancel</button></div>
+<p class="note">The key or photograph is encrypted on this phone and sent directly to your device. This page does not upload it to the website host.</p>
+</main><script src="pairing.js" defer></script></body></html>
+
