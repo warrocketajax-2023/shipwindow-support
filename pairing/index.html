@@ -6,7 +6,7 @@
 <body><main><p class="brand">SHIPWINDOW</p><h1>Connect to your window</h1>
 <p id="status" role="status">Checking your secure setup session…</p>
 <p>Keep this phone and your ShipWindow device on the same local network. Guest Wi-Fi or network isolation may prevent a connection.</p>
-<section id="keySection" hidden><h2>Your Open Waters key</h2><p>Get your own key from <a href="https://openwaters.io/ais/token/" target="_blank" rel="noopener noreferrer">Open Waters</a>, then return and paste it here.</p>
+<section id="keySection" hidden><h2>Your Open Waters key</h2><ol><li>Open the <a href="https://openwaters.io/ais/token/" target="_blank" rel="noopener noreferrer">Open Waters token page</a> in a separate tab.</li><li>Find the <strong>Your station</strong> section and the field labelled <strong>Token</strong>.</li><li>Press <strong>Copy</strong> immediately beneath the token.</li><li>Return to this tab and paste the key beginning with <strong>ak1</strong>.</li></ol><p>You do not need to configure a station, AIS receiver, MQTT, UDP or additional software.</p>
 <label for="key">AIS key</label><input id="key" type="password" autocomplete="off" autocapitalize="none" spellcheck="false"><label class="check"><input id="show" type="checkbox"> Show key</label></section>
 <section id="photoSection" hidden><h2>Choose a photograph</h2><p id="target"></p><label for="photo">JPEG, PNG or another supported image, up to 10 MB</label><input id="photo" type="file" accept="image/*"></section>
 <div class="actions"><button id="send" disabled>Send to ShipWindow</button><button id="cancel" class="secondary">Cancel</button></div>
