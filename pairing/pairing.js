@@ -56,7 +56,7 @@
     let plain=null;
     try {
       const current=session,attempt=generation;
-      if(current.purpose==='AIS_KEY') {plain=encoder.encode($('key').value.trim());if(plain.length<8||plain.length>4096)throw Error('Enter a valid key.');}
+      if(current.purpose==='AIS_KEY') {const value=$('key').value.trim();if(!value.startsWith('ak1')||/\s/.test(value)||value.length<8||value.length>4096)throw Error('Copy the Token beginning with ak1 from Your station. A station ID, MQTT address or command is not the token.');plain=encoder.encode(value);}
       else {const file=$('photo').files[0];if(!file || file.size===0 || file.size>10*1024*1024)throw Error('Choose an image up to 10 MB.');plain=new Uint8Array(await file.arrayBuffer());}
       if(generation!==attempt || session!==current){plain.fill(0);return;}
       busy=true;send.disabled=true;status.textContent='Encrypting and sending…';
