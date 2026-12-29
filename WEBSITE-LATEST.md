@@ -21,3 +21,9 @@
 - Branding audit: removed the unauthorised homepage slogan. The approved tagline is exactly "See a ship. Know its name." Retain the existing logo and wordmark; do not add alternate slogans without approval. Reviewed headings and footers across website pages.
 
 - **Standing rule (Gareth, 20 December 2026):** No pricing, plan details, trial lengths or promotional commercial terms on public website pages, including beta.html. Google Play is the authoritative source. Generic redemption and account-management guidance remains permitted. See AGENTS.md. Redemption is now included before opening ShipWindow in the beta flow.
+
+
+## 29 December 2026 - Quick Tips review
+- Added a compact Quick Tips section to beta.html after installation and before subscription/feedback information, with a jump link and links to the existing illustrated guide.
+- Tips cover viewing boundaries, automatic AIS, vessel filtering and rotation, details, personal photos/backgrounds, and supported photo/settings transfer. No new commercial terms, app release claims or installation links were introduced.
+- Review branch only; no merge or deployment. Verify the exact current Android beta build controls and mobile/desktop rendering before publishing, particularly the newer bulk photo-transfer workflow.
