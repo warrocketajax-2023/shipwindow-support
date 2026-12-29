@@ -32,3 +32,7 @@
 - Replaced Quick Tips cards with tester-style, expandable questions. The photo answer identifies Wikimedia Commons and mentions Gareth's discussions with paid providers without promises or dates.
 - Expanded the existing guide with Android personal-photo steps, My Photos collection-transfer steps, and individual iPhone-to-Google-TV photo upload. Verified labels against BR009 Android source and BR008 cross-device UAT; captured the actual BR009 Pixel Tablet emulator My Photos screen (no pairing code or personal photographs).
 - BR008's closed beta release includes collection transfer; BR009 approval was not verified. No installation links, pricing, app code, or production settings changed. Review branch only; no merge or deployment. Browser rendering and final tester validation still outstanding.
+
+## 29 December 2026 - Publication approval
+- Gareth reviewed the rendered local preview and explicitly approved publication. Promoted the reviewed FAQ, guide and tablet capture at `21c608d` to main. No app code or commercial terms changed.
+- GitHub Pages deployment was pending at the first public-page inspection; verify the live Quick Tips and linked guide after the build completes.
