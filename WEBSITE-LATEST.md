@@ -27,3 +27,8 @@
 - Added a compact Quick Tips section to beta.html after installation and before subscription/feedback information, with a jump link and links to the existing illustrated guide.
 - Tips cover viewing boundaries, automatic AIS, vessel filtering and rotation, details, personal photos/backgrounds, and supported photo/settings transfer. No new commercial terms, app release claims or installation links were introduced.
 - Review branch only; no merge or deployment. Verify the exact current Android beta build controls and mobile/desktop rendering before publishing, particularly the newer bulk photo-transfer workflow.
+
+## 29 December 2026 - FAQ and photo-transfer detail
+- Replaced Quick Tips cards with tester-style, expandable questions. The photo answer identifies Wikimedia Commons and mentions Gareth's discussions with paid providers without promises or dates.
+- Expanded the existing guide with Android personal-photo steps, My Photos collection-transfer steps, and individual iPhone-to-Google-TV photo upload. Verified labels against BR009 Android source and BR008 cross-device UAT; captured the actual BR009 Pixel Tablet emulator My Photos screen (no pairing code or personal photographs).
+- BR008's closed beta release includes collection transfer; BR009 approval was not verified. No installation links, pricing, app code, or production settings changed. Review branch only; no merge or deployment. Browser rendering and final tester validation still outstanding.
